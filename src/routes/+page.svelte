@@ -404,6 +404,15 @@
         <span>© {new Date().getFullYear()} TransfertCM. Tous droits réservés.</span>
         <span>Douala, Cameroun</span>
       </div>
+      <a
+        class="foot-credit"
+        href="https://gs-dot-dev.vercel.app/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <img src="/branding/gs-logo.png" alt="GS.dev" />
+        <span>Powered by <strong>GS.dev</strong></span>
+      </a>
     </div>
   </footer>
 </div>
@@ -840,6 +849,11 @@
   .foot-col li{margin-bottom:10px; font-size:13.5px;}
   .foot-col a:hover{color:#fff;}
   .foot-bottom{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; padding-top:24px; font-size:12.5px;}
+  .foot-credit{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-top:24px; font-size:12.5px; color:rgba(255,255,255,.4); transition:color .2s ease;}
+  .foot-credit:hover{color:#fff;}
+  .foot-credit img{height:24px; width:auto; opacity:.7; transition:opacity .2s ease;}
+  .foot-credit:hover img{opacity:1;}
+  .foot-credit strong{font-weight:600;}
 
 
   /* ---------- Animations ---------- */
